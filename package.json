@@ -1,7 +1,8 @@
 {
   "scripts": {
     "test": "node --test",
-    "start": "vite --host 127.0.0.1"
+    "start": "vite --host 127.0.0.1",
+    "build": "vite build"
   },
   "dependencies": {
     "three": "^0.181.0",
