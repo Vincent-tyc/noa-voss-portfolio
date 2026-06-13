@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal website concept for a video creator with a 3D fluid stage and non-linear motion."
+    />
+    <title>NOA VOSS - Video Creator</title>
+  </head>
+  <body>
+    <canvas id="fluid-stage" aria-label="Animated 3D fluid scene"></canvas>
+
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="NOA VOSS home">NOA/VOSS</a>
+      <nav aria-label="Primary navigation">
+        <a href="#cuts">Cuts</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__meta kinetic" data-depth="-0.16">
+          <span>Creator / Director / Editor</span>
+          <span>00:01:18:24</span>
+        </div>
+        <div class="hero__copy kinetic" data-depth="0.28">
+          <p class="eyebrow">Liquid motion systems for stories that move fast.</p>
+          <h1 id="hero-title">NOA VOSS</h1>
+          <p class="hero__intro">
+            I build short-form films, launch visuals, and high-velocity social edits with a
+            tactile mix of camera work, 3D motion, sound design, and grade.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#cuts">View cuts</a>
+            <a class="button button--ghost" href="#contact">Book a session</a>
+          </div>
+        </div>
+        <aside class="signal-panel kinetic" data-depth="0.42" aria-label="Project signal metrics">
+          <span>live reel</span>
+          <strong>18.6M</strong>
+          <small>campaign views tracked across edits, launch teasers, and creator drops</small>
+        </aside>
+      </section>
+
+      <section id="cuts" class="section section--cuts" aria-labelledby="cuts-title">
+        <div class="section__heading kinetic" data-depth="-0.12">
+          <p class="eyebrow">Selected Cuts</p>
+          <h2 id="cuts-title">Frames built to collide.</h2>
+        </div>
+        <div class="cut-rail">
+          <article class="cut-card kinetic" data-depth="0.18">
+            <div class="cut-card__visual visual--cyan"></div>
+            <span>Music Film</span>
+            <h3>Afterimage Static</h3>
+            <p>Night-run footage, analog glitches, and fast reframing around percussion.</p>
+          </article>
+          <article class="cut-card cut-card--tall kinetic" data-depth="0.34">
+            <div class="cut-card__visual visual--lime"></div>
+            <span>Launch Spot</span>
+            <h3>Signal Bloom</h3>
+            <p>A product reveal cut around fluid surfaces, kinetic captions, and macro detail.</p>
+          </article>
+          <article class="cut-card kinetic" data-depth="0.08">
+            <div class="cut-card__visual visual--rose"></div>
+            <span>Creator Series</span>
+            <h3>Low Light Diary</h3>
+            <p>Handheld pacing, intimate sound beds, and editorial jumps that keep the pulse up.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="process" class="section section--process" aria-labelledby="process-title">
+        <div class="section__heading kinetic" data-depth="0.2">
+          <p class="eyebrow">Process Wall</p>
+          <h2 id="process-title">One pipeline from shoot to release.</h2>
+        </div>
+        <div class="process-grid">
+          <article class="process-item kinetic" data-depth="-0.08">
+            <span>01</span>
+            <h3>Direction</h3>
+            <p>Concept boards, motion references, shot intent, and creator-safe scripting.</p>
+          </article>
+          <article class="process-item kinetic" data-depth="0.12">
+            <span>02</span>
+            <h3>Capture</h3>
+            <p>Lean lighting, practical texture, vertical-first framing, and modular coverage.</p>
+          </article>
+          <article class="process-item kinetic" data-depth="-0.18">
+            <span>03</span>
+            <h3>Post</h3>
+            <p>Edit rhythm, grade, sound, type movement, and 3D inserts in one controlled pass.</p>
+          </article>
+          <article class="process-item kinetic" data-depth="0.24">
+            <span>04</span>
+            <h3>Delivery</h3>
+            <p>Platform variants, loop points, hook tests, thumbnails, and release-ready exports.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact" aria-labelledby="contact-title">
+        <div class="contact__inner kinetic" data-depth="-0.1">
+          <p class="eyebrow">Contact Dock</p>
+          <h2 id="contact-title">Bring the edit into orbit.</h2>
+          <a class="contact-link" href="mailto:studio@noavoss.example">studio@noavoss.example</a>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
